@@ -1,0 +1,7 @@
+.vscode/settings.json
+
+.venv
+aoc2026.egg-info/
+
+*input.txt
+*example.txt
